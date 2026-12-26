@@ -27,9 +27,10 @@ Na minha empresa, cuido do produto de ponta a ponta. O primeiro em produção é
 
 | Área | Ferramentas |
 | :--- | :--- |
-| **Backend** | C#, .NET, ASP.NET Core, EF Core, PostgreSQL |
+| **Backend** | C#, .NET, ASP.NET Core, EF Core, Node.js, PostgreSQL |
 | **Frontend** | React, TypeScript, Tailwind CSS |
 | **Arquitetura** | Clean Architecture, DDD, monólito modular |
-| **Infraestrutura** | Docker, Oracle Cloud, Cloudflare |
+| **Infraestrutura** | AWS, Oracle Cloud (OCI), Docker, Cloudflare |
+| **Sistemas legados** | Delphi, com migração para .NET e React |
 | **Inteligência artificial** | Semantic Kernel, integrações por MCP |
 | **Gestão** | Scrum, Kanban, Jira |
