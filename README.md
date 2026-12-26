@@ -5,6 +5,8 @@
 
 Levo sistemas da ideia à produção: planejo o trabalho, defino a arquitetura, escrevo código e acompanho a entrega.
 
+**5 anos de experiência, equipe de 10 pessoas e 3 sistemas legados migrados.**
+
 Hoje conduzo, como Tech Lead, a reescrita de um sistema antigo em .NET e React. Em paralelo, desenvolvo os produtos da [Shibui System](https://shibuisystem.com), empresa que fundei em Contagem (MG).
 
 Meu código fica em repositórios privados, do trabalho e da minha empresa. Somando as duas contas que uso, foram mais de 7.600 contribuições no GitHub nos 12 meses até dezembro de 2026. O gráfico no fim da página mostra só as desta conta.
