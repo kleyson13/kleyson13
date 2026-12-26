@@ -14,8 +14,11 @@ Hoje conduzo, como Tech Lead, a reescrita de um sistema antigo em .NET e React. 
 **Desenvolvimento**<br>
 Trabalho do banco de dados à interface, com C#, .NET, PostgreSQL, React e TypeScript. Segurança e testes entram desde o começo do projeto.
 
+**Arquitetura de software**<br>
+Separo as regras de negócio da tecnologia, para o sistema evoluir sem precisar ser reescrito. As regras de arquitetura viram testes automáticos, que barram o que foge do desenho. No ShibuiFlow, essa base sustenta dados isolados por empresa, filas para pagamentos e integrações com outros sistemas.
+
 **Liderança técnica**<br>
-Respondo pela arquitetura e pelas decisões técnicas, registro o motivo de cada escolha e reviso código para manter o padrão da equipe.
+Respondo pelas decisões técnicas, registro o motivo de cada escolha e reviso código para manter o padrão da equipe.
 
 **Gestão de projetos**<br>
 Organizo o trabalho em sprints curtas, com prioridade e prazo definidos. Cada sprint termina com uma versão publicada.
@@ -28,10 +31,9 @@ Na minha empresa, cuido do produto de ponta a ponta. O primeiro em produção é
 | Área | Ferramentas |
 | :--- | :--- |
 | **Backend** | C#, .NET, ASP.NET Core, EF Core, Node.js, PostgreSQL |
-| **Frontend** | React, TypeScript, Tailwind CSS |
-| **Desktop** | Windows Forms, Electron |
-| **Arquitetura** | Clean Architecture, DDD, monólito modular |
+| **Frontend** | React, TypeScript, Tailwind CSS, Electron |
+| **Arquitetura** | Clean Architecture, DDD, SOLID, monólito modular, Feature-Sliced Design |
 | **Infraestrutura** | AWS, Oracle Cloud (OCI), Docker, Cloudflare |
-| **Sistemas legados** | Delphi, com migração para .NET e React |
+| **Sistemas legados** | Delphi e Windows Forms, com migração para .NET e React |
 | **Inteligência artificial** | Semantic Kernel, integrações por MCP |
 | **Gestão** | Scrum, Kanban, Jira |
