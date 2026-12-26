@@ -1,16 +1,35 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escura.svg">
+  <img src="assets/capa-clara.svg" width="100%" alt="Kleyson Mariano: desenvolvedor, Tech Lead, gestor de projetos e fundador da Shibui System">
+</picture>
 
-<!--
-**kleyson13/kleyson13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Levo sistemas da ideia à produção: planejo o trabalho, defino a arquitetura, escrevo código e acompanho a entrega.
 
-Here are some ideas to get you started:
+Hoje conduzo, como Tech Lead, a reescrita de um sistema antigo em .NET e React. Em paralelo, desenvolvo os produtos da [Shibui System](https://shibuisystem.com), empresa que fundei em Contagem (MG).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/kleyson-mariano/) &nbsp;|&nbsp; [Shibui System](https://shibuisystem.com) &nbsp;|&nbsp; [contato@shibuisystem.com](mailto:contato@shibuisystem.com)
+
+## O que faço
+
+**Desenvolvimento**<br>
+Trabalho do banco de dados à interface, com C#, .NET, PostgreSQL, React e TypeScript. Segurança e testes entram desde o começo do projeto.
+
+**Liderança técnica**<br>
+Respondo pela arquitetura e pelas decisões técnicas, registro o motivo de cada escolha e reviso código para manter o padrão da equipe.
+
+**Gestão de projetos**<br>
+Organizo o trabalho em sprints curtas, com prioridade e prazo definidos. Cada sprint termina com uma versão publicada.
+
+**Shibui System**<br>
+Na minha empresa, cuido do produto de ponta a ponta. O primeiro em produção é o [ShibuiFlow](https://shibuisystem.com/shibuiflow/), de gestão de projetos.
+
+## Tecnologias
+
+| Área | Ferramentas |
+| :--- | :--- |
+| **Backend** | C#, .NET, ASP.NET Core, EF Core, PostgreSQL |
+| **Frontend** | React, TypeScript, Tailwind CSS |
+| **Arquitetura** | Clean Architecture, DDD, monólito modular |
+| **Infraestrutura** | Docker, Oracle Cloud, Cloudflare |
+| **Inteligência artificial** | Semantic Kernel, integrações por MCP |
+| **Gestão** | Scrum, Kanban, Jira |
