@@ -29,6 +29,7 @@ Na minha empresa, cuido do produto de ponta a ponta. O primeiro em produção é
 | :--- | :--- |
 | **Backend** | C#, .NET, ASP.NET Core, EF Core, Node.js, PostgreSQL |
 | **Frontend** | React, TypeScript, Tailwind CSS |
+| **Desktop** | Windows Forms, Electron |
 | **Arquitetura** | Clean Architecture, DDD, monólito modular |
 | **Infraestrutura** | AWS, Oracle Cloud (OCI), Docker, Cloudflare |
 | **Sistemas legados** | Delphi, com migração para .NET e React |
