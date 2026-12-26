@@ -9,7 +9,7 @@ Levo sistemas da ideia à produção: planejo o trabalho, defino a arquitetura, 
 
 Hoje conduzo, como Tech Lead, a reescrita de um sistema antigo em .NET e React. Em paralelo, desenvolvo os produtos da [Shibui System](https://shibuisystem.com), empresa que fundei em Contagem (MG).
 
-Meu código fica em repositórios privados, do trabalho e da minha empresa. Somando as duas contas que uso, foram mais de 7.600 contribuições no GitHub nos 12 meses até dezembro de 2026. O gráfico no fim da página mostra só as desta conta.
+Quase todo o meu código fica em repositórios privados, do trabalho e da minha empresa. Somando as duas contas que uso, foram mais de 7.600 contribuições no GitHub nos 12 meses até dezembro de 2026. O gráfico no fim da página mostra só as desta conta.
 
 [LinkedIn](https://www.linkedin.com/in/kleyson-mariano/) &nbsp;|&nbsp; [Shibui System](https://shibuisystem.com) &nbsp;|&nbsp; [contato@shibuisystem.com](mailto:contato@shibuisystem.com)
 
@@ -29,6 +29,11 @@ Organizo o trabalho em sprints curtas, com prioridade e prazo definidos. Cada sp
 
 **Shibui System**<br>
 Na minha empresa, cuido do produto de ponta a ponta. O primeiro em produção é o [ShibuiFlow](https://shibuisystem.com/shibuiflow/), de gestão de projetos.
+
+## Código aberto
+
+**[monolito-modular-dotnet](https://github.com/kleyson13/monolito-modular-dotnet)**<br>
+Uma API em .NET que mostra como organizo um sistema por contextos de negócio. As normas de camadas, contextos e nomes são testes: quem foge do desenho quebra o build. O repositório traz também as decisões de arquitetura, com o que cada uma custou.
 
 ## Tecnologias
 
